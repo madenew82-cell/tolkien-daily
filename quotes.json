@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "timezone": "America/New_York",
   "entries": [
     {
@@ -10,7 +10,19 @@
       "chapter": "Epilogue",
       "theme": "Joy",
       "context": "In the essay’s conclusion, Tolkien identifies the Incarnation as the great unexpected turn toward joy in human history.",
-      "reference": "https://assets-us-01.kc-usercontent.com/c7bb3f89-eb78-007e-971a-d5864cf7a236/55878368-8d09-4741-ab30-7cd576d5e8c3/Tolkien_On%20Fairy-stories_Excerpt.pdf#page=4"
+      "reference": "https://assets-us-01.kc-usercontent.com/c7bb3f89-eb78-007e-971a-d5864cf7a236/55878368-8d09-4741-ab30-7cd576d5e8c3/Tolkien_On%20Fairy-stories_Excerpt.pdf#page=4",
+      "slot": "am"
+    },
+    {
+      "date": "2026-12-25",
+      "slot": "pm",
+      "quote": "May it be a light to you in dark places, when all other lights go out.",
+      "speaker": "Galadriel",
+      "work": "The Fellowship of the Ring",
+      "chapter": "Farewell to Lórien",
+      "theme": "Hope",
+      "context": "Galadriel gives Frodo a phial containing the light of Eärendil’s star, a gift for the darkness ahead.",
+      "reference": "https://tolkiengateway.net/wiki/Farewell_to_L%C3%B3rien"
     },
     {
       "date": "2026-12-26",
@@ -20,7 +32,19 @@
       "chapter": "The Return Journey",
       "theme": "Generosity",
       "context": "Thorin’s farewell to Bilbo puts companionship and simple pleasures above wealth.",
-      "reference": "https://www.sparknotes.com/lit/hobbit/section10/"
+      "reference": "https://www.sparknotes.com/lit/hobbit/section10/",
+      "slot": "am"
+    },
+    {
+      "date": "2026-12-26",
+      "slot": "pm",
+      "quote": "… you are only quite a little fellow in a wide world after all!",
+      "speaker": "Gandalf",
+      "work": "The Hobbit",
+      "chapter": "The Last Stage",
+      "theme": "Humility",
+      "context": "At Bilbo’s home after the adventure, Gandalf affectionately reminds him that he is part of a story far greater than himself.",
+      "reference": "https://tolkiengateway.net/wiki/The_Last_Stage"
     },
     {
       "date": "2026-12-27",
@@ -30,7 +54,19 @@
       "chapter": "The Ring Goes South",
       "theme": "Loyalty",
       "context": "As the company prepares to depart Rivendell, Gimli speaks about standing by companions through hardship.",
-      "reference": "https://www.fantasyflightgames.com/ffg_content/middle-earth_quest/middle-earth-quest-rules/MEQ_Rules_Web.pdf#page=20"
+      "reference": "https://www.fantasyflightgames.com/ffg_content/middle-earth_quest/middle-earth-quest-rules/MEQ_Rules_Web.pdf#page=20",
+      "slot": "am"
+    },
+    {
+      "date": "2026-12-27",
+      "slot": "pm",
+      "quote": "I will take the Ring, though I do not know the way.",
+      "speaker": "Frodo Baggins",
+      "work": "The Fellowship of the Ring",
+      "chapter": "The Council of Elrond",
+      "theme": "Courage",
+      "context": "Frodo volunteers to carry the Ring into Mordor despite having no clear idea how he will reach it.",
+      "reference": "https://tolkien.soc.ucam.org/sites/default/files/anor/anor29_orig.pdf#page=19"
     },
     {
       "date": "2026-12-28",
@@ -40,7 +76,19 @@
       "chapter": "Three Is Company",
       "theme": "Courage",
       "context": "The Elf’s parting encouragement helps Frodo face a danger that has reached even his familiar homeland.",
-      "reference": "https://beta.tolkiengateway.net/wiki/Three_is_Company"
+      "reference": "https://beta.tolkiengateway.net/wiki/Three_is_Company",
+      "slot": "am"
+    },
+    {
+      "date": "2026-12-28",
+      "slot": "pm",
+      "quote": "Let the unseen days be. Today is more than enough.",
+      "speaker": "Sador",
+      "work": "The Children of Húrin",
+      "chapter": "The Departure of Túrin",
+      "theme": "Peace",
+      "context": "Sador offers young Túrin an alternative to making confident promises about a future neither of them can foresee.",
+      "reference": "https://tolkiengateway.net/wiki/Sador"
     },
     {
       "date": "2026-12-29",
@@ -50,7 +98,19 @@
       "chapter": "The Passing of the Grey Company",
       "theme": "Faithfulness",
       "context": "Aragorn reminds Éowyn that defending others is worthwhile even when nobody is left to celebrate the deed.",
-      "reference": "https://wist.info/tolkien-jrr/54625/"
+      "reference": "https://wist.info/tolkien-jrr/54625/",
+      "slot": "am"
+    },
+    {
+      "date": "2026-12-29",
+      "slot": "pm",
+      "quote": "I am in fact a Hobbit (in all but size).",
+      "speaker": "J.R.R. Tolkien",
+      "work": "The Letters of J.R.R. Tolkien",
+      "chapter": "Letter 213 to Deborah Webster",
+      "theme": "Humor",
+      "context": "Tolkien describes his own tastes and habits in a letter to a reader, revealing his affection for gardens, simple pleasures and hobbit-like living.",
+      "reference": "https://christianhistoryinstitute.org/magazine/article/tolkien-did-you-know/"
     },
     {
       "date": "2026-12-30",
@@ -60,7 +120,19 @@
       "chapter": "Over Hill and Under Hill",
       "theme": "Discovery",
       "context": "Tolkien’s narrator makes a wry observation about exploring—and finding things you did not set out to discover.",
-      "reference": "https://www.magicalquote.com/bookquotes/there-is-nothing-like-looking/"
+      "reference": "https://www.magicalquote.com/bookquotes/there-is-nothing-like-looking/",
+      "slot": "am"
+    },
+    {
+      "date": "2026-12-30",
+      "slot": "pm",
+      "quote": "For even the very wise cannot see all ends.",
+      "speaker": "Gandalf",
+      "work": "The Fellowship of the Ring",
+      "chapter": "The Shadow of the Past",
+      "theme": "Mercy",
+      "context": "Gandalf cautions Frodo against assuming he knows what Gollum deserves or how the creature may yet matter.",
+      "reference": "https://wist.info/tolkien-jrr/3882/"
     },
     {
       "date": "2026-12-31",
@@ -70,7 +142,19 @@
       "chapter": "The Council of Elrond",
       "theme": "Hope",
       "context": "At the council in Rivendell, Gandalf argues against treating uncertain outcomes as inevitable defeats.",
-      "reference": "https://wist.info/tolkien-jrr/14716/"
+      "reference": "https://wist.info/tolkien-jrr/14716/",
+      "slot": "am"
+    },
+    {
+      "date": "2026-12-31",
+      "slot": "pm",
+      "quote": "May the wind under your wings bear you where the sun sails and the moon walks.",
+      "speaker": "Gandalf",
+      "work": "The Hobbit",
+      "chapter": "Queer Lodgings",
+      "theme": "Beauty",
+      "context": "Gandalf answers the Eagles with a fitting traditional farewell after they carry the company to safety.",
+      "reference": "https://tolkiengateway.net/wiki/Queer_Lodgings"
     },
     {
       "date": "2027-01-01",
@@ -80,7 +164,19 @@
       "chapter": "The Shadow of the Past",
       "theme": "Purpose",
       "context": "When Frodo wishes he lived in a different age, Gandalf redirects him toward what he can actually choose.",
-      "reference": "https://www.sparknotes.com/lit/fellowship/quotes/"
+      "reference": "https://www.sparknotes.com/lit/fellowship/quotes/",
+      "slot": "am"
+    },
+    {
+      "date": "2027-01-01",
+      "slot": "pm",
+      "quote": "… there was light and high beauty for ever beyond its reach.",
+      "speaker": "Narrator",
+      "work": "The Return of the King",
+      "chapter": "The Land of Shadow",
+      "theme": "Hope",
+      "context": "Sam glimpses a star above Mordor and realizes that the darkness cannot extinguish all beauty.",
+      "reference": "https://wist.info/tolkien-jrr/15494/"
     },
     {
       "date": "2027-01-02",
@@ -90,7 +186,19 @@
       "chapter": "Inside Information",
       "theme": "Wisdom",
       "context": "A humorous reminder from the narrator that plans should account for inconvenient realities.",
-      "reference": "https://wist.info/tolkien-jrr/3880/"
+      "reference": "https://wist.info/tolkien-jrr/3880/",
+      "slot": "am"
+    },
+    {
+      "date": "2027-01-02",
+      "slot": "pm",
+      "quote": "Do not be hasty, that is my motto.",
+      "speaker": "Treebeard",
+      "work": "The Two Towers",
+      "chapter": "Treebeard",
+      "theme": "Patience",
+      "context": "Meeting Merry and Pippin in Fangorn, Treebeard takes his time deciding what to make of the unfamiliar visitors.",
+      "reference": "https://www.bookrags.com/studyguide-lordrings/chapanal026.html"
     },
     {
       "date": "2027-01-03",
@@ -100,7 +208,19 @@
       "chapter": "The Grey Havens",
       "theme": "Grief",
       "context": "Gandalf refuses to dismiss the sorrow of parting, even at the end of a victorious adventure.",
-      "reference": "https://thetolkienist.com/2014/05/26/tears-evil/"
+      "reference": "https://thetolkienist.com/2014/05/26/tears-evil/",
+      "slot": "am"
+    },
+    {
+      "date": "2027-01-03",
+      "slot": "pm",
+      "quote": "I am glad you are here with me. Here at the end of all things, Sam.",
+      "speaker": "Frodo Baggins",
+      "work": "The Return of the King",
+      "chapter": "Mount Doom",
+      "theme": "Friendship",
+      "context": "After the Ring is destroyed, Frodo takes comfort in Sam’s presence as they face what seems to be their final moment together.",
+      "reference": "https://www.sparknotes.com/lit/returnking/section13/"
     },
     {
       "date": "2027-01-04",
@@ -110,7 +230,19 @@
       "chapter": "Letter to Michael Tolkien, 1 November 1963",
       "theme": "Wisdom",
       "context": "In a personal letter reflecting on disappointments in academic life, Tolkien resists allowing cynicism to define the whole truth.",
-      "reference": "https://en.wikiquote.org/wiki/Cynicism"
+      "reference": "https://en.wikiquote.org/wiki/Cynicism",
+      "slot": "am"
+    },
+    {
+      "date": "2027-01-04",
+      "slot": "pm",
+      "quote": "No, the burned hand teaches best. After that advice about fire goes to the heart.",
+      "speaker": "Gandalf",
+      "work": "The Two Towers",
+      "chapter": "The Palantír",
+      "theme": "Experience",
+      "context": "After Pippin’s encounter with the seeing-stone, Gandalf considers how a firsthand mistake can teach what a warning could not.",
+      "reference": "https://go2train.co/wp-content/uploads/2025/11/The-Lord-of-the-Rings-by-J.R.R.-Tolkien.pdf#page=623"
     },
     {
       "date": "2027-01-05",
@@ -120,7 +252,19 @@
       "chapter": "Not at Home",
       "theme": "Hope",
       "context": "Bilbo’s characteristic optimism helps the company think beyond its immediate predicament inside the Lonely Mountain.",
-      "reference": "https://tolkiengateway.net/wiki/Not_at_Home"
+      "reference": "https://tolkiengateway.net/wiki/Not_at_Home",
+      "slot": "am"
+    },
+    {
+      "date": "2027-01-05",
+      "slot": "pm",
+      "quote": "Go not to the Elves for counsel, for they will say both no and yes.",
+      "speaker": "Frodo Baggins",
+      "work": "The Fellowship of the Ring",
+      "chapter": "Three Is Company",
+      "theme": "Humor",
+      "context": "Frodo jokingly repeats a hobbit saying when Gildor refuses to give him a straightforward answer.",
+      "reference": "https://tolkiengateway.net/wiki/Three_is_Company"
     },
     {
       "date": "2027-01-06",
@@ -130,7 +274,19 @@
       "chapter": "Lothlórien",
       "theme": "Beauty",
       "context": "Haldir acknowledges the dangers of Middle-earth while insisting that beauty and love have not vanished.",
-      "reference": "https://tolkiengateway.net/wiki/Lothl%C3%B3rien_%28chapter%29"
+      "reference": "https://tolkiengateway.net/wiki/Lothl%C3%B3rien_%28chapter%29",
+      "slot": "am"
+    },
+    {
+      "date": "2027-01-06",
+      "slot": "pm",
+      "quote": "This quest may be attempted by the weak with as much hope as the strong.",
+      "speaker": "Elrond",
+      "work": "The Fellowship of the Ring",
+      "chapter": "The Council of Elrond",
+      "theme": "Courage",
+      "context": "Elrond explains that the task of destroying the Ring does not depend on conventional strength or power.",
+      "reference": "https://wist.info/tolkien-jrr/52014/"
     },
     {
       "date": "2027-01-07",
@@ -140,7 +296,19 @@
       "chapter": "The Last Debate",
       "theme": "Perseverance",
       "context": "Legolas recalls encouraging Gimli when their journey to Minas Tirith seemed impossibly slow.",
-      "reference": "https://www.azquotes.com/quote/361279"
+      "reference": "https://www.azquotes.com/quote/361279",
+      "slot": "am"
+    },
+    {
+      "date": "2027-01-07",
+      "slot": "pm",
+      "quote": "Do not spoil the wonder with haste!",
+      "speaker": "Legolas",
+      "work": "The Return of the King",
+      "chapter": "The Passing of the Grey Company",
+      "theme": "Wonder",
+      "context": "When Gimli wishes to visit the Glittering Caves again, Legolas reminds him that they have promised to return in a time of peace.",
+      "reference": "https://cdnc.heyzine.com/files/uploaded/v2/7a7546403ef58ef5dc5b5969abbf694aaec75110.pdf#page=57"
     },
     {
       "date": "2027-01-08",
@@ -150,7 +318,23 @@
       "chapter": "The Window on the West",
       "theme": "Integrity",
       "context": "Sam praises Faramir for refusing an opportunity to take the Ring. Faramir values the approval of someone whose character he respects, yet insists that he has simply done what was right.",
-      "reference": "https://tolkiengateway.net/wiki/The_Two_Towers/Quotations"
+      "reference": "https://tolkiengateway.net/wiki/The_Two_Towers/Quotations",
+      "slot": "am"
+    },
+    {
+      "date": "2027-01-08",
+      "slot": "pm",
+      "quote": "I cordially dislike allegory in all its manifestations…",
+      "speaker": "J.R.R. Tolkien",
+      "work": "The Lord of the Rings",
+      "chapter": "Foreword to the Second Edition",
+      "theme": "Imagination",
+      "context": "Tolkien distinguishes between an author's deliberate allegory and the freedom readers have to discover their own applications of a story.",
+      "reference": "https://tolkiengateway.net/wiki/The_Lord_of_the_Rings/Quotations"
     }
-  ]
+  ],
+  "releaseTimes": {
+    "am": "06:00",
+    "pm": "16:00"
+  }
 }

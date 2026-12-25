@@ -19,17 +19,28 @@ const sidePad = family === 'small' ? 19 : family === 'large' ? 22 : 20;
 w.setPadding(verticalPad, sidePad, verticalPad, sidePad);
 w.spacing = 0;
 
-// The website and notification use the same date key: Eastern Time.
-function easternDate(date) {
-  // US Eastern daylight-saving transitions: second Sunday of March at
-  // 07:00 UTC, first Sunday of November at 06:00 UTC.
+// Eastern wall-clock conversion, independent of the phone's time zone.
+function easternOffset(date) {
   const year=date.getUTCFullYear();
   const firstMarch=new Date(Date.UTC(year,2,1)).getUTCDay();
   const firstNovember=new Date(Date.UTC(year,10,1)).getUTCDay();
   const start=Date.UTC(year,2,1+(7-firstMarch)%7+7,7);
   const end=Date.UTC(year,10,1+(7-firstNovember)%7,6);
-  const offset=(date.getTime()>=start && date.getTime()<end)?-4:-5;
-  return new Date(date.getTime()+offset*3600000).toISOString().slice(0,10);
+  return date.getTime()>=start && date.getTime()<end ? -4 : -5;
+}
+function easternWall(date) { return new Date(date.getTime()+easternOffset(date)*3600000); }
+function entryKey(e) { return e.date+'T'+(e.slot==='pm'?'16:00':'06:00'); }
+function activeKey(date=new Date()) {
+  const wall=easternWall(date),hour=wall.getUTCHours();
+  if(hour<6) { wall.setUTCDate(wall.getUTCDate()-1); return wall.toISOString().slice(0,10)+'T16:00'; }
+  return wall.toISOString().slice(0,10)+(hour>=16?'T16:00':'T06:00');
+}
+function nextRelease(date=new Date()) {
+  const wall=easternWall(date),hour=wall.getUTCHours();
+  if(hour>=16) wall.setUTCDate(wall.getUTCDate()+1);
+  wall.setUTCHours(hour>=6 && hour<16 ? 16 : 6,0,0,0);
+  const offset=easternOffset(new Date(wall.getTime()+5*3600000));
+  return new Date(wall.getTime()-offset*3600000);
 }
 function valid(data) {
   return data && Array.isArray(data.entries) && data.entries.some(e => /^\d{4}-\d{2}-\d{2}$/.test(e.date) && typeof e.quote==='string');
@@ -72,6 +83,7 @@ const [borderImage,dragonImage] = await Promise.all([
 if (borderImage) w.backgroundImage=borderImage;
 else applyPalette();
 let data = null;
+let needsRetry = false;
 if (!feedURL.startsWith('https://')) {
   w.addSpacer();
   addText('Connect your quote feed.',Font.mediumSystemFont(16),palette.ink); w.addSpacer();
@@ -82,12 +94,14 @@ if (!feedURL.startsWith('https://')) {
     if (!valid(candidate)) throw new Error('Invalid quote feed');
     data = candidate; fm.writeString(cachePath,JSON.stringify({url:feedURL,data}));
   } catch (err) {
+    needsRetry = true;
     try { const cache = JSON.parse(fm.readString(cachePath)); if (cache.url === feedURL && valid(cache.data)) data=cache.data; } catch(e){}
   }
-  const date = easternDate(new Date());
-  // Use today's entry, or the most recent previous entry with a visible date.
-  const entry = data && data.entries.filter(e=>e.date<=date).sort((a,b)=>b.date.localeCompare(a.date))[0];
+  const key = activeKey();
+  // Never show an unreleased quote, even when the feed is cached.
+  const entry = data && data.entries.filter(e=>entryKey(e)<=key).sort((a,b)=>entryKey(b).localeCompare(entryKey(a)))[0];
   if (!entry) {
+    needsRetry = true;
     w.addSpacer();
     addText(data ? 'The first quote is coming soon.' : 'Quote feed unavailable.',Font.mediumSystemFont(17),palette.ink);
     w.addSpacer(); addText('Tap to open the website.',Font.systemFont(10),palette.gold);
@@ -98,12 +112,14 @@ if (!feedURL.startsWith('https://')) {
     const credit = entry.speaker+'  ·  '+entry.work;
     const creditSize = small ? 8 : large ? 12 : 9;
     const twoCreditLines = credit.length > (small ? 26 : large ? 67 : 56);
-    const stale = entry.date!==date;
+    const stale = entryKey(entry)!==key;
+    if (stale) needsRetry = true;
 
     const gap = large ? 6 : 3;
-    const artWidth = small ? (len>130?75:len>75?88:104)
+    const baseArtWidth = small ? (len>130?75:len>75?88:104)
       : large ? (len>180?205:len>110?230:255)
       : (len>220?115:len>155?132:len>110?145:len>75?160:181);
+    const artWidth = Math.round(baseArtWidth * 0.92);
     const size = small ? (len>130?10:len>75?11:len>45?12:14)
       : large ? (len>180?20:len>110?24:28)
       : (len>220?11.5:len>155?12.5:len>110?14:len>75?15.5:18);
@@ -125,14 +141,16 @@ if (!feedURL.startsWith('https://')) {
     author.lineLimit=twoCreditLines?2:1; author.minimumScaleFactor=0.65;
     if (stale) {
       w.addSpacer(gap);
-      addText('Last quote · '+entry.date,Font.systemFont(8),palette.credit).lineLimit=1;
+      addText('Last quote · '+entry.date+' '+(entry.slot==='pm'?'PM':'AM'),Font.systemFont(8),palette.credit).lineLimit=1;
     }
     w.addSpacer();
   }
   w.url = feedURL.replace(/quotes\.json(?:\?.*)?$/,'');
 }
-// The date is checked again on each refresh. iOS chooses actual refresh time.
-w.refreshAfterDate = new Date(Date.now()+30*60*1000);
+// Request refresh at the next 6 am / 4 pm Eastern release. iOS decides actual timing.
+// On network failure or an incomplete feed, request an earlier retry as well.
+const next=nextRelease();
+w.refreshAfterDate = new Date(Math.min(next.getTime(),needsRetry?Date.now()+30*60*1000:Infinity));
 Script.setWidget(w);
 if (!config.runsInWidget) await w.presentMedium();
 Script.complete();

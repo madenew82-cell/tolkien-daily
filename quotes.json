@@ -1,16 +1,156 @@
-{"version":1,"timezone":"America/New_York","entries":[
-{"date":"2026-12-25","quote":"The Birth of Christ is the eucatastrophe of Man’s history.","speaker":"J.R.R. Tolkien","work":"On Fairy-Stories","chapter":"Epilogue","theme":"Joy","context":"In the essay’s conclusion, Tolkien identifies the Incarnation as the great unexpected turn toward joy in human history.","reference":"https://assets-us-01.kc-usercontent.com/c7bb3f89-eb78-007e-971a-d5864cf7a236/55878368-8d09-4741-ab30-7cd576d5e8c3/Tolkien_On%20Fairy-stories_Excerpt.pdf#page=4"},
-{"date":"2026-12-26","quote":"If more of us valued food and cheer and song above hoarded gold, it would be a merrier world.","speaker":"Thorin Oakenshield","work":"The Hobbit","chapter":"The Return Journey","theme":"Generosity","context":"Thorin’s farewell to Bilbo puts companionship and simple pleasures above wealth.","reference":"https://www.sparknotes.com/lit/hobbit/section10/"},
-{"date":"2026-12-27","quote":"Faithless is he that says farewell when the road darkens.","speaker":"Gimli","work":"The Fellowship of the Ring","chapter":"The Ring Goes South","theme":"Loyalty","context":"As the company prepares to depart Rivendell, Gimli speaks about standing by companions through hardship.","reference":"https://www.fantasyflightgames.com/ffg_content/middle-earth_quest/middle-earth-quest-rules/MEQ_Rules_Web.pdf#page=20"},
-{"date":"2026-12-28","quote":"Courage is found in unlikely places.","speaker":"Gildor Inglorion","work":"The Fellowship of the Ring","chapter":"Three Is Company","theme":"Courage","context":"The Elf’s parting encouragement helps Frodo face a danger that has reached even his familiar homeland.","reference":"https://beta.tolkiengateway.net/wiki/Three_is_Company"},
-{"date":"2026-12-29","quote":"Yet the deeds will not be less valiant because they are unpraised.","speaker":"Aragorn","work":"The Return of the King","chapter":"The Passing of the Grey Company","theme":"Faithfulness","context":"Aragorn reminds Éowyn that defending others is worthwhile even when nobody is left to celebrate the deed.","reference":"https://wist.info/tolkien-jrr/54625/"},
-{"date":"2026-12-30","quote":"There is nothing like looking, if you want to find something.","speaker":"Narrator","work":"The Hobbit","chapter":"Over Hill and Under Hill","theme":"Discovery","context":"Tolkien’s narrator makes a wry observation about exploring—and finding things you did not set out to discover.","reference":"https://www.magicalquote.com/bookquotes/there-is-nothing-like-looking/"},
-{"date":"2026-12-31","quote":"Despair is only for those who see the end beyond all doubt. We do not.","speaker":"Gandalf","work":"The Fellowship of the Ring","chapter":"The Council of Elrond","theme":"Hope","context":"At the council in Rivendell, Gandalf argues against treating uncertain outcomes as inevitable defeats.","reference":"https://wist.info/tolkien-jrr/14716/"},
-{"date":"2027-01-01","quote":"All we have to decide is what to do with the time that is given us.","speaker":"Gandalf","work":"The Fellowship of the Ring","chapter":"The Shadow of the Past","theme":"Purpose","context":"When Frodo wishes he lived in a different age, Gandalf redirects him toward what he can actually choose.","reference":"https://www.sparknotes.com/lit/fellowship/quotes/"},
-{"date":"2027-01-02","quote":"It does not do to leave a live dragon out of your calculations, if you live near him.","speaker":"Narrator","work":"The Hobbit","chapter":"Inside Information","theme":"Wisdom","context":"A humorous reminder from the narrator that plans should account for inconvenient realities.","reference":"https://wist.info/tolkien-jrr/3880/"},
-{"date":"2027-01-03","quote":"I will not say: do not weep; for not all tears are an evil.","speaker":"Gandalf","work":"The Return of the King","chapter":"The Grey Havens","theme":"Grief","context":"Gandalf refuses to dismiss the sorrow of parting, even at the end of a victorious adventure.","reference":"https://thetolkienist.com/2014/05/26/tears-evil/"},
-{"date":"2027-01-04","quote":"The greater part of the truth is always hidden, in regions out of the reach of cynicism.","speaker":"J.R.R. Tolkien","work":"The Letters of J.R.R. Tolkien","chapter":"Letter to Michael Tolkien, 1 November 1963","theme":"Wisdom","context":"In a personal letter reflecting on disappointments in academic life, Tolkien resists allowing cynicism to define the whole truth.","reference":"https://en.wikiquote.org/wiki/Cynicism"},
-{"date":"2027-01-05","quote":"While there’s life there’s hope!","speaker":"Bilbo Baggins","work":"The Hobbit","chapter":"Not at Home","theme":"Hope","context":"Bilbo’s characteristic optimism helps the company think beyond its immediate predicament inside the Lonely Mountain.","reference":"https://tolkiengateway.net/wiki/Not_at_Home"},
-{"date":"2027-01-06","quote":"… still there is much that is fair …","speaker":"Haldir","work":"The Fellowship of the Ring","chapter":"Lothlórien","theme":"Beauty","context":"Haldir acknowledges the dangers of Middle-earth while insisting that beauty and love have not vanished.","reference":"https://tolkiengateway.net/wiki/Lothl%C3%B3rien_%28chapter%29"},
-{"date":"2027-01-07","quote":"Oft hope is born, when all is forlorn.","speaker":"Legolas","work":"The Return of the King","chapter":"The Last Debate","theme":"Perseverance","context":"Legolas recalls encouraging Gimli when their journey to Minas Tirith seemed impossibly slow.","reference":"https://www.azquotes.com/quote/361279"}
-]}
+{
+  "version": 1,
+  "timezone": "America/New_York",
+  "entries": [
+    {
+      "date": "2026-12-25",
+      "quote": "The Birth of Christ is the eucatastrophe of Man’s history.",
+      "speaker": "J.R.R. Tolkien",
+      "work": "On Fairy-Stories",
+      "chapter": "Epilogue",
+      "theme": "Joy",
+      "context": "In the essay’s conclusion, Tolkien identifies the Incarnation as the great unexpected turn toward joy in human history.",
+      "reference": "https://assets-us-01.kc-usercontent.com/c7bb3f89-eb78-007e-971a-d5864cf7a236/55878368-8d09-4741-ab30-7cd576d5e8c3/Tolkien_On%20Fairy-stories_Excerpt.pdf#page=4"
+    },
+    {
+      "date": "2026-12-26",
+      "quote": "If more of us valued food and cheer and song above hoarded gold, it would be a merrier world.",
+      "speaker": "Thorin Oakenshield",
+      "work": "The Hobbit",
+      "chapter": "The Return Journey",
+      "theme": "Generosity",
+      "context": "Thorin’s farewell to Bilbo puts companionship and simple pleasures above wealth.",
+      "reference": "https://www.sparknotes.com/lit/hobbit/section10/"
+    },
+    {
+      "date": "2026-12-27",
+      "quote": "Faithless is he that says farewell when the road darkens.",
+      "speaker": "Gimli",
+      "work": "The Fellowship of the Ring",
+      "chapter": "The Ring Goes South",
+      "theme": "Loyalty",
+      "context": "As the company prepares to depart Rivendell, Gimli speaks about standing by companions through hardship.",
+      "reference": "https://www.fantasyflightgames.com/ffg_content/middle-earth_quest/middle-earth-quest-rules/MEQ_Rules_Web.pdf#page=20"
+    },
+    {
+      "date": "2026-12-28",
+      "quote": "Courage is found in unlikely places.",
+      "speaker": "Gildor Inglorion",
+      "work": "The Fellowship of the Ring",
+      "chapter": "Three Is Company",
+      "theme": "Courage",
+      "context": "The Elf’s parting encouragement helps Frodo face a danger that has reached even his familiar homeland.",
+      "reference": "https://beta.tolkiengateway.net/wiki/Three_is_Company"
+    },
+    {
+      "date": "2026-12-29",
+      "quote": "Yet the deeds will not be less valiant because they are unpraised.",
+      "speaker": "Aragorn",
+      "work": "The Return of the King",
+      "chapter": "The Passing of the Grey Company",
+      "theme": "Faithfulness",
+      "context": "Aragorn reminds Éowyn that defending others is worthwhile even when nobody is left to celebrate the deed.",
+      "reference": "https://wist.info/tolkien-jrr/54625/"
+    },
+    {
+      "date": "2026-12-30",
+      "quote": "There is nothing like looking, if you want to find something.",
+      "speaker": "Narrator",
+      "work": "The Hobbit",
+      "chapter": "Over Hill and Under Hill",
+      "theme": "Discovery",
+      "context": "Tolkien’s narrator makes a wry observation about exploring—and finding things you did not set out to discover.",
+      "reference": "https://www.magicalquote.com/bookquotes/there-is-nothing-like-looking/"
+    },
+    {
+      "date": "2026-12-31",
+      "quote": "Despair is only for those who see the end beyond all doubt. We do not.",
+      "speaker": "Gandalf",
+      "work": "The Fellowship of the Ring",
+      "chapter": "The Council of Elrond",
+      "theme": "Hope",
+      "context": "At the council in Rivendell, Gandalf argues against treating uncertain outcomes as inevitable defeats.",
+      "reference": "https://wist.info/tolkien-jrr/14716/"
+    },
+    {
+      "date": "2027-01-01",
+      "quote": "All we have to decide is what to do with the time that is given us.",
+      "speaker": "Gandalf",
+      "work": "The Fellowship of the Ring",
+      "chapter": "The Shadow of the Past",
+      "theme": "Purpose",
+      "context": "When Frodo wishes he lived in a different age, Gandalf redirects him toward what he can actually choose.",
+      "reference": "https://www.sparknotes.com/lit/fellowship/quotes/"
+    },
+    {
+      "date": "2027-01-02",
+      "quote": "It does not do to leave a live dragon out of your calculations, if you live near him.",
+      "speaker": "Narrator",
+      "work": "The Hobbit",
+      "chapter": "Inside Information",
+      "theme": "Wisdom",
+      "context": "A humorous reminder from the narrator that plans should account for inconvenient realities.",
+      "reference": "https://wist.info/tolkien-jrr/3880/"
+    },
+    {
+      "date": "2027-01-03",
+      "quote": "I will not say: do not weep; for not all tears are an evil.",
+      "speaker": "Gandalf",
+      "work": "The Return of the King",
+      "chapter": "The Grey Havens",
+      "theme": "Grief",
+      "context": "Gandalf refuses to dismiss the sorrow of parting, even at the end of a victorious adventure.",
+      "reference": "https://thetolkienist.com/2014/05/26/tears-evil/"
+    },
+    {
+      "date": "2027-01-04",
+      "quote": "The greater part of the truth is always hidden, in regions out of the reach of cynicism.",
+      "speaker": "J.R.R. Tolkien",
+      "work": "The Letters of J.R.R. Tolkien",
+      "chapter": "Letter to Michael Tolkien, 1 November 1963",
+      "theme": "Wisdom",
+      "context": "In a personal letter reflecting on disappointments in academic life, Tolkien resists allowing cynicism to define the whole truth.",
+      "reference": "https://en.wikiquote.org/wiki/Cynicism"
+    },
+    {
+      "date": "2027-01-05",
+      "quote": "While there’s life there’s hope!",
+      "speaker": "Bilbo Baggins",
+      "work": "The Hobbit",
+      "chapter": "Not at Home",
+      "theme": "Hope",
+      "context": "Bilbo’s characteristic optimism helps the company think beyond its immediate predicament inside the Lonely Mountain.",
+      "reference": "https://tolkiengateway.net/wiki/Not_at_Home"
+    },
+    {
+      "date": "2027-01-06",
+      "quote": "… still there is much that is fair …",
+      "speaker": "Haldir",
+      "work": "The Fellowship of the Ring",
+      "chapter": "Lothlórien",
+      "theme": "Beauty",
+      "context": "Haldir acknowledges the dangers of Middle-earth while insisting that beauty and love have not vanished.",
+      "reference": "https://tolkiengateway.net/wiki/Lothl%C3%B3rien_%28chapter%29"
+    },
+    {
+      "date": "2027-01-07",
+      "quote": "Oft hope is born, when all is forlorn.",
+      "speaker": "Legolas",
+      "work": "The Return of the King",
+      "chapter": "The Last Debate",
+      "theme": "Perseverance",
+      "context": "Legolas recalls encouraging Gimli when their journey to Minas Tirith seemed impossibly slow.",
+      "reference": "https://www.azquotes.com/quote/361279"
+    },
+    {
+      "date": "2027-01-08",
+      "quote": "The praise of the praiseworthy is above all rewards.",
+      "speaker": "Faramir",
+      "work": "The Two Towers",
+      "chapter": "The Window on the West",
+      "theme": "Integrity",
+      "context": "Sam praises Faramir for refusing an opportunity to take the Ring. Faramir values the approval of someone whose character he respects, yet insists that he has simply done what was right.",
+      "reference": "https://tolkiengateway.net/wiki/The_Two_Towers/Quotations"
+    }
+  ]
+}

@@ -13,10 +13,11 @@ const fm = FileManager.local();
 const cachePath = fm.joinPath(fm.documentsDirectory(), 'tolkien-daily-cache-v1.json');
 const w = new ListWidget();
 const family = ['small','medium','large'].includes(config.widgetFamily) ? config.widgetFamily : 'medium';
-// Keep the clean sides available for long text, and keep credit close to the lower strip.
-const topPad = family === 'small' ? 18 : 27;
-const bottomPad = family === 'small' ? 19 : 29;
-const sidePad = family === 'small' ? 12 : 17;
+// Reserve the illustrated header, and center the quote and source as a
+// single group in the clear space below it.
+const topPad = family === 'small' ? 53 : family === 'large' ? 110 : 68;
+const bottomPad = family === 'small' ? 9 : family === 'large' ? 28 : 10;
+const sidePad = family === 'small' ? 24 : family === 'large' ? 36 : 25;
 w.setPadding(topPad, sidePad, bottomPad, sidePad);
 w.spacing = 0;
 
@@ -48,8 +49,8 @@ function applyPalette() {
 // Decorative background: supplied dragon illustration with a Black Speech Ring-verse border.
 // Tengwar transcription: Glǽmscrafu (ashnazgdurbatuluk.html); Tengwar Annatar Italic, Johan Winge.
 async function applyBorder() {
-  const name = 'ring-horizontal-'+family+'-'+(light?'light':'dark')+'.jpg';
-  const imageCache = fm.joinPath(fm.documentsDirectory(), 'tolkien-daily-v4-'+name);
+  const name = 'ring-sides-dragon-top-'+family+'-'+(light?'light':'dark')+'.jpg';
+  const imageCache = fm.joinPath(fm.documentsDirectory(), 'tolkien-daily-v5-'+name);
   try {
     if (fm.fileExists(imageCache)) {
       const cached = fm.readImage(imageCache);
@@ -57,13 +58,13 @@ async function applyBorder() {
     }
   } catch (e) {}
   try {
-    const req = new Request('https://madenew82-cell.github.io/tolkien-daily/horizontal-assets/'+name);
+    const req = new Request('https://madenew82-cell.github.io/tolkien-daily/balanced-assets/'+name);
     req.timeoutInterval = 8;
     const img = await req.loadImage();
     if (!img) throw new Error('Missing border image');
     w.backgroundImage = img;
     try { fm.writeImage(imageCache,img); } catch (e) {}
-  } catch (e) { applyPalette(); }
+  } catch (e) { applyPalette(); w.setPadding(16,16,16,16); }
 }
 await applyBorder();
 let data = null;
@@ -91,29 +92,26 @@ if (!feedURL.startsWith('https://')) {
     const large = family === 'large';
     const len = entry.quote.length;
     const credit = entry.speaker+'  ·  '+entry.work;
-    const creditSize = small ? 9 : large ? 12 : 10;
-    // Balance the footer height above the main quote, so both flexible
-    // spacers center the quote over the centered dragon illustration.
-    const twoCreditLines = credit.length > (small ? 30 : 67);
-    const creditHeight = Math.ceil(creditSize*1.2)*(twoCreditLines ? 2 : 1);
-    const balance = creditHeight + bottomPad - topPad;
+    const creditSize = small ? 8 : large ? 12 : 9;
+    const twoCreditLines = credit.length > (small ? 26 : large ? 67 : 56);
     const stale = entry.date!==date;
-    // Keep the date visible only when the displayed quote is stale.
+
+    // Flexible spacers above AND below the complete quote-and-credit group
+    // keep both elements together and distribute leftover room evenly.
+    w.addSpacer();
     if (stale) {
       addText('Last quote · '+entry.date,Font.systemFont(8),palette.credit).lineLimit=1;
       w.addSpacer(3);
     }
-    const offset = Math.max(0, balance-(stale?13:0));
-    if (offset) w.addSpacer(offset);
-    w.addSpacer();
-    const size = small ? (len>110?12:len>75?14:16)
-      : large ? (len>180?21:len>110?24:28)
-      : (len>160?15:len>110?17:20);
+    const size = small ? (len>130?10:len>75?11:len>45?12:14)
+      : large ? (len>180?20:len>110?24:28)
+      : (len>220?12:len>155?13.5:len>110?14.5:len>75?16:18);
     const q = addText('“'+entry.quote+'”',new Font('Georgia',size),palette.ink);
-    q.minimumScaleFactor=0.60; q.lineLimit=large?12:small?6:4;
-    w.addSpacer();
+    q.minimumScaleFactor=0.60; q.lineLimit=large?12:small?7:5;
+    w.addSpacer(small?3:large?7:4);
     const author = addText(credit,Font.mediumSystemFont(creditSize),palette.credit);
     author.lineLimit=twoCreditLines?2:1; author.minimumScaleFactor=0.65;
+    w.addSpacer();
   }
   w.url = feedURL.replace(/quotes\.json(?:\?.*)?$/,'');
 }

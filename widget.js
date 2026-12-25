@@ -13,8 +13,12 @@ const fm = FileManager.local();
 const cachePath = fm.joinPath(fm.documentsDirectory(), 'tolkien-daily-cache-v1.json');
 const w = new ListWidget();
 const family = ['small','medium','large'].includes(config.widgetFamily) ? config.widgetFamily : 'medium';
-const pad = family === 'small' ? 25 : 27;
-w.setPadding(pad, pad, pad, pad);
+// Keep the clean sides available for long text, and keep credit close to the lower strip.
+const topPad = family === 'small' ? 18 : 27;
+const bottomPad = family === 'small' ? 19 : 29;
+const sidePad = family === 'small' ? 12 : 17;
+w.setPadding(topPad, sidePad, bottomPad, sidePad);
+w.spacing = 0;
 
 // The website and notification use the same date key: Eastern Time.
 function easternDate(date) {
@@ -44,8 +48,8 @@ function applyPalette() {
 // Decorative background: supplied dragon illustration with a Black Speech Ring-verse border.
 // Tengwar transcription: Glǽmscrafu (ashnazgdurbatuluk.html); Tengwar Annatar Italic, Johan Winge.
 async function applyBorder() {
-  const name = 'ring-'+family+'-'+(light?'light':'dark')+'.jpg';
-  const imageCache = fm.joinPath(fm.documentsDirectory(), 'tolkien-daily-v3-'+name);
+  const name = 'ring-horizontal-'+family+'-'+(light?'light':'dark')+'.jpg';
+  const imageCache = fm.joinPath(fm.documentsDirectory(), 'tolkien-daily-v4-'+name);
   try {
     if (fm.fileExists(imageCache)) {
       const cached = fm.readImage(imageCache);
@@ -53,7 +57,7 @@ async function applyBorder() {
     }
   } catch (e) {}
   try {
-    const req = new Request('https://madenew82-cell.github.io/tolkien-daily/ring-assets/'+name);
+    const req = new Request('https://madenew82-cell.github.io/tolkien-daily/horizontal-assets/'+name);
     req.timeoutInterval = 8;
     const img = await req.loadImage();
     if (!img) throw new Error('Missing border image');
@@ -86,11 +90,21 @@ if (!feedURL.startsWith('https://')) {
     const small = family === 'small';
     const large = family === 'large';
     const len = entry.quote.length;
+    const credit = entry.speaker+'  ·  '+entry.work;
+    const creditSize = small ? 9 : large ? 12 : 10;
+    // Balance the footer height above the main quote, so both flexible
+    // spacers center the quote over the centered dragon illustration.
+    const twoCreditLines = credit.length > (small ? 30 : 67);
+    const creditHeight = Math.ceil(creditSize*1.2)*(twoCreditLines ? 2 : 1);
+    const balance = creditHeight + bottomPad - topPad;
+    const stale = entry.date!==date;
     // Keep the date visible only when the displayed quote is stale.
-    if (entry.date!==date) {
+    if (stale) {
       addText('Last quote · '+entry.date,Font.systemFont(8),palette.credit).lineLimit=1;
       w.addSpacer(3);
     }
+    const offset = Math.max(0, balance-(stale?13:0));
+    if (offset) w.addSpacer(offset);
     w.addSpacer();
     const size = small ? (len>110?12:len>75?14:16)
       : large ? (len>180?21:len>110?24:28)
@@ -98,8 +112,8 @@ if (!feedURL.startsWith('https://')) {
     const q = addText('“'+entry.quote+'”',new Font('Georgia',size),palette.ink);
     q.minimumScaleFactor=0.60; q.lineLimit=large?12:small?6:4;
     w.addSpacer();
-    const author = addText(entry.speaker+'  ·  '+entry.work,Font.mediumSystemFont(small?9:large?12:10),palette.credit);
-    author.lineLimit=2; author.minimumScaleFactor=0.65;
+    const author = addText(credit,Font.mediumSystemFont(creditSize),palette.credit);
+    author.lineLimit=twoCreditLines?2:1; author.minimumScaleFactor=0.65;
   }
   w.url = feedURL.replace(/quotes\.json(?:\?.*)?$/,'');
 }

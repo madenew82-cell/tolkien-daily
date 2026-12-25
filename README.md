@@ -27,3 +27,5 @@ A ChatGPT task can be connected to the published feed after the URL is verified.
 ## About
 
 Independent literary reading companion. Not affiliated with the Tolkien Estate. All quotations belong to their respective rights holders.
+
+Widget artwork uses the user-supplied illustration as a watermark and a Tengwar rendering of the Ring verse in Black Speech. Transcription reference: https://glaemscrafu.jrrvf.com/english/ashnazgdurbatuluk.html. Typeface: Tengwar Annatar Italic by Johan Winge.

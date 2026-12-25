@@ -13,7 +13,7 @@ const fm = FileManager.local();
 const cachePath = fm.joinPath(fm.documentsDirectory(), 'tolkien-daily-cache-v1.json');
 const w = new ListWidget();
 const family = ['small','medium','large'].includes(config.widgetFamily) ? config.widgetFamily : 'medium';
-const pad = family === 'small' ? 23 : 24;
+const pad = family === 'small' ? 25 : 27;
 w.setPadding(pad, pad, pad, pad);
 
 // The website and notification use the same date key: Eastern Time.
@@ -41,11 +41,11 @@ function applyPalette() {
   gradient.endPoint = new Point(1,1);
   w.backgroundGradient = gradient;
 }
-// The background contains the Quenya greeting “Elen síla lúmenn’ omentielvo”
-// in classical Tengwar, typeset with Tengwar Eldamar using Glǽmscrafu's transcription.
+// Decorative background: supplied dragon illustration with a Black Speech Ring-verse border.
+// Tengwar transcription: Glǽmscrafu (ashnazgdurbatuluk.html); Tengwar Annatar Italic, Johan Winge.
 async function applyBorder() {
-  const name = 'border-'+family+'-'+(light?'light':'dark')+'.png';
-  const imageCache = fm.joinPath(fm.documentsDirectory(), 'tolkien-daily-v2-'+name);
+  const name = 'ring-'+family+'-'+(light?'light':'dark')+'.jpg';
+  const imageCache = fm.joinPath(fm.documentsDirectory(), 'tolkien-daily-v3-'+name);
   try {
     if (fm.fileExists(imageCache)) {
       const cached = fm.readImage(imageCache);
@@ -53,7 +53,7 @@ async function applyBorder() {
     }
   } catch (e) {}
   try {
-    const req = new Request('https://madenew82-cell.github.io/tolkien-daily/border-assets/'+name);
+    const req = new Request('https://madenew82-cell.github.io/tolkien-daily/ring-assets/'+name);
     req.timeoutInterval = 8;
     const img = await req.loadImage();
     if (!img) throw new Error('Missing border image');

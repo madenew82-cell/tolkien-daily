@@ -15,9 +15,9 @@ const w = new ListWidget();
 const family = ['small','medium','large'].includes(config.widgetFamily) ? config.widgetFamily : 'medium';
 // Reserve the illustrated header, and center the quote and source as a
 // single group in the clear space below it.
-const topPad = family === 'small' ? 53 : family === 'large' ? 110 : 68;
-const bottomPad = family === 'small' ? 9 : family === 'large' ? 28 : 10;
-const sidePad = family === 'small' ? 24 : family === 'large' ? 36 : 25;
+const topPad = family === 'small' ? 56 : family === 'large' ? 116 : 73;
+const bottomPad = family === 'small' ? 18 : family === 'large' ? 28 : 18;
+const sidePad = family === 'small' ? 19 : family === 'large' ? 22 : 20;
 w.setPadding(topPad, sidePad, bottomPad, sidePad);
 w.spacing = 0;
 
@@ -49,8 +49,8 @@ function applyPalette() {
 // Decorative background: supplied dragon illustration with a Black Speech Ring-verse border.
 // Tengwar transcription: Glǽmscrafu (ashnazgdurbatuluk.html); Tengwar Annatar Italic, Johan Winge.
 async function applyBorder() {
-  const name = 'ring-sides-dragon-top-'+family+'-'+(light?'light':'dark')+'.jpg';
-  const imageCache = fm.joinPath(fm.documentsDirectory(), 'tolkien-daily-v5-'+name);
+  const name = 'ring-wrap-dragon-top-'+family+'-'+(light?'light':'dark')+'.jpg';
+  const imageCache = fm.joinPath(fm.documentsDirectory(), 'tolkien-daily-v6-'+name);
   try {
     if (fm.fileExists(imageCache)) {
       const cached = fm.readImage(imageCache);
@@ -58,7 +58,7 @@ async function applyBorder() {
     }
   } catch (e) {}
   try {
-    const req = new Request('https://madenew82-cell.github.io/tolkien-daily/balanced-assets/'+name);
+    const req = new Request('https://madenew82-cell.github.io/tolkien-daily/wrap-assets/'+name);
     req.timeoutInterval = 8;
     const img = await req.loadImage();
     if (!img) throw new Error('Missing border image');
@@ -105,10 +105,10 @@ if (!feedURL.startsWith('https://')) {
     }
     const size = small ? (len>130?10:len>75?11:len>45?12:14)
       : large ? (len>180?20:len>110?24:28)
-      : (len>220?12:len>155?13.5:len>110?14.5:len>75?16:18);
+      : (len>220?11.5:len>155?12.5:len>110?14:len>75?15.5:18);
     const q = addText('“'+entry.quote+'”',new Font('Georgia',size),palette.ink);
     q.minimumScaleFactor=0.60; q.lineLimit=large?12:small?7:5;
-    w.addSpacer(small?3:large?7:4);
+    w.addSpacer(small?3:large?7:3);
     const author = addText(credit,Font.mediumSystemFont(creditSize),palette.credit);
     author.lineLimit=twoCreditLines?2:1; author.minimumScaleFactor=0.65;
     w.addSpacer();

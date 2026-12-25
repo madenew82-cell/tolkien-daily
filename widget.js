@@ -1,8 +1,14 @@
 // Tolkien Daily • Scriptable
-// The website's setup button fills in FEED_URL for you. Alternatively paste
-// the full https://.../quotes.json address into the Scriptable widget parameter.
+// The website's setup button fills in FEED_URL for you.
+// Widget parameter: leave blank for black/gold; enter light for ivory/gold.
+// An existing HTTPS feed URL parameter is also supported.
 const FEED_URL = "REPLACE_WITH_PUBLISHED_FEED_URL";
-const feedURL = (args.widgetParameter || FEED_URL).trim();
+const parameter = String(args.widgetParameter || '').trim();
+const light = parameter.toLowerCase() === 'light';
+const feedURL = parameter.startsWith('https://') ? parameter : FEED_URL;
+const palette = light
+  ? { background: ['faf9f5','ede8db'], ink:'181715', gold:'876327', credit:'6a5028' }
+  : { background: ['101010','232221'], ink:'f7f6f1', gold:'d2af65', credit:'d7bd88' };
 const fm = FileManager.local();
 const cachePath = fm.joinPath(fm.documentsDirectory(), 'tolkien-daily-cache-v1.json');
 const w = new ListWidget();
@@ -26,17 +32,19 @@ function valid(data) {
 function addText(text, font, color) {
   const line = w.addText(text); line.font = font; line.textColor = new Color(color); return line;
 }
-function themeBackground(theme) {
-  const colors = {Joy:['183329','536044'],Generosity:['3d3020','6b5436'],Loyalty:['182f37','3a5359'],Courage:['3a3030','6a4f39'],Faithfulness:['213a32','50634d'],Discovery:['223c42','385f60'],Hope:['253044','4e5d68'],Purpose:['30382a','676948'],Wisdom:['302b37','544b60'],Grief:['242f3b','475b61'],Beauty:['243d30','597450'],Perseverance:['302c2a','645746']};
-  const palette = colors[theme] || ['1c3028','4d5940'];
-  const gradient = new LinearGradient(); gradient.colors = palette.map(c=>new Color(c)); gradient.locations = [0,1]; gradient.startPoint = new Point(0,0); gradient.endPoint = new Point(1,1); w.backgroundGradient = gradient;
+function applyPalette() {
+  const gradient = new LinearGradient();
+  gradient.colors = palette.background.map(c=>new Color(c));
+  gradient.locations = [0,1]; gradient.startPoint = new Point(0,0);
+  gradient.endPoint = new Point(1,1);
+  w.backgroundGradient = gradient;
 }
 let data = null, offline = false;
 if (!feedURL.startsWith('https://')) {
-  themeBackground('Hope');
-  addText('TOLKIEN DAILY',Font.boldSystemFont(10),'d5c59a'); w.addSpacer();
-  addText('Connect your quote feed.',Font.mediumSystemFont(16),'faf0dd'); w.addSpacer();
-  addText('Open the website’s widget setup or edit its parameter.',Font.systemFont(10),'d5c59a');
+  applyPalette();
+  addText('TOLKIEN DAILY',Font.boldSystemFont(10),palette.gold); w.addSpacer();
+  addText('Connect your quote feed.',Font.mediumSystemFont(16),palette.ink); w.addSpacer();
+  addText('Open the website’s widget setup or edit its parameter.',Font.systemFont(10),palette.gold);
 } else {
   try {
     const req = new Request(feedURL); req.timeoutInterval = 12; const candidate = await req.loadJSON();
@@ -50,20 +58,20 @@ if (!feedURL.startsWith('https://')) {
   // Use today's entry, or the most recent previous entry with a visible date.
   const entry = data && data.entries.filter(e=>e.date<=date).sort((a,b)=>b.date.localeCompare(a.date))[0];
   if (!entry) {
-    themeBackground('Hope'); addText('TOLKIEN DAILY',Font.boldSystemFont(10),'d5c59a'); w.addSpacer();
-    addText(data ? 'The first quote is coming soon.' : 'Quote feed unavailable.',Font.mediumSystemFont(17),'faf0dd');
-    w.addSpacer(); addText('Tap to open the website.',Font.systemFont(10),'d5c59a');
+    applyPalette(); addText('TOLKIEN DAILY',Font.boldSystemFont(10),palette.gold); w.addSpacer();
+    addText(data ? 'The first quote is coming soon.' : 'Quote feed unavailable.',Font.mediumSystemFont(17),palette.ink);
+    w.addSpacer(); addText('Tap to open the website.',Font.systemFont(10),palette.gold);
   } else {
-    themeBackground(entry.theme);
+    applyPalette();
     const small = config.widgetFamily === 'small';
     const overline = entry.date===date ? 'TOLKIEN DAILY  •  '+entry.theme.toUpperCase() : 'LAST QUOTE  •  '+entry.date;
-    addText(overline,Font.boldSystemFont(9),'e5d4aa').lineLimit=1;
+    addText(overline,Font.boldSystemFont(9),palette.gold).lineLimit=1;
     w.addSpacer(6);
     const size = small ? (entry.quote.length>75?14:17) : (entry.quote.length>110?17:20);
-    const q = addText('“'+entry.quote+'”',new Font('Georgia',size),'fff7e8'); q.minimumScaleFactor=0.62; q.lineLimit=small?5:4;
+    const q = addText('“'+entry.quote+'”',new Font('Georgia',size),palette.ink); q.minimumScaleFactor=0.62; q.lineLimit=small?5:4;
     w.addSpacer();
-    const author = addText(entry.speaker+'  ·  '+entry.work,Font.mediumSystemFont(small?9:10),'e7d8bb'); author.lineLimit=small?2:1; author.minimumScaleFactor=0.7;
-    if (offline) addText('Offline cache',Font.systemFont(9),'e7d8bb');
+    const author = addText(entry.speaker+'  ·  '+entry.work,Font.mediumSystemFont(small?9:10),palette.credit); author.lineLimit=small?2:1; author.minimumScaleFactor=0.7;
+    if (offline) addText('Offline cache',Font.systemFont(9),palette.credit);
   }
   w.url = feedURL.replace(/quotes\.json(?:\?.*)?$/,'');
 }

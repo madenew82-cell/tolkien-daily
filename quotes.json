@@ -331,6 +331,28 @@
       "theme": "Imagination",
       "context": "Tolkien distinguishes between an author's deliberate allegory and the freedom readers have to discover their own applications of a story.",
       "reference": "https://tolkiengateway.net/wiki/The_Lord_of_the_Rings/Quotations"
+    },
+    {
+      "date": "2027-01-09",
+      "slot": "am",
+      "quote": "But in God’s kingdom the presence of the greatest does not depress the small.",
+      "speaker": "J.R.R. Tolkien",
+      "work": "On Fairy-Stories",
+      "chapter": "Epilogue",
+      "theme": "Faith",
+      "context": "In the essay’s Christian conclusion, Tolkien argues that redemption does not diminish human creativity or the value of small things.",
+      "reference": "https://hc.edu/news-and-events/2016/02/02/gospel-good-catastrophe/"
+    },
+    {
+      "date": "2027-01-09",
+      "slot": "pm",
+      "quote": "And he that breaks a thing to find out what it is has left the path of wisdom.",
+      "speaker": "Gandalf",
+      "work": "The Fellowship of the Ring",
+      "chapter": "The Council of Elrond",
+      "theme": "Wisdom",
+      "context": "Gandalf recounts his response to Saruman’s rejection of his white robes. His warning challenges the assumption that taking something apart necessarily leads to understanding it.",
+      "reference": "https://digitalcommons.fiu.edu/record/9519/files/9519_gorelick_2013_enchanters_spell_jrr_tolk.pdf#page=75"
     }
   ],
   "releaseTimes": {

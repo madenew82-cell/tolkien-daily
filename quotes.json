@@ -353,6 +353,28 @@
       "theme": "Wisdom",
       "context": "Gandalf recounts his response to Saruman’s rejection of his white robes. His warning challenges the assumption that taking something apart necessarily leads to understanding it.",
       "reference": "https://digitalcommons.fiu.edu/record/9519/files/9519_gorelick_2013_enchanters_spell_jrr_tolk.pdf#page=75"
+    },
+    {
+      "date": "2027-01-10",
+      "slot": "am",
+      "quote": "I can’t carry it for you, but I can carry you and it as well.",
+      "speaker": "Samwise Gamgee",
+      "work": "The Return of the King",
+      "chapter": "Mount Doom",
+      "theme": "Friendship",
+      "context": "When Frodo can no longer climb Mount Doom, Sam realizes that he can help his friend bear the hardship even though he cannot take the Ring from him.",
+      "reference": "https://dash.harvard.edu/server/api/core/bitstreams/c974f8e6-e7df-42ad-ab54-207ab6c39349/content#page=55"
+    },
+    {
+      "date": "2027-01-10",
+      "slot": "pm",
+      "quote": "Do not scorn pity that is the gift of a gentle heart, Éowyn!",
+      "speaker": "Faramir",
+      "work": "The Return of the King",
+      "chapter": "The Steward and the King",
+      "theme": "Compassion",
+      "context": "As they recover from the war, Faramir encourages Éowyn not to confuse genuine compassion with condescension. He recognizes her dignity and courage.",
+      "reference": "https://spectrum.library.concordia.ca/id/eprint/990012/8/Vietri_PhD_S2022.pdf#page=143"
     }
   ],
   "releaseTimes": {

@@ -375,6 +375,28 @@
       "theme": "Compassion",
       "context": "As they recover from the war, Faramir encourages Éowyn not to confuse genuine compassion with condescension. He recognizes her dignity and courage.",
       "reference": "https://spectrum.library.concordia.ca/id/eprint/990012/8/Vietri_PhD_S2022.pdf#page=143"
+    },
+    {
+      "date": "2027-01-11",
+      "slot": "am",
+      "quote": "The hands of the king are the hands of a healer.",
+      "speaker": "Ioreth",
+      "work": "The Return of the King",
+      "chapter": "The Houses of Healing",
+      "theme": "Servant Leadership",
+      "context": "Ioreth recalls an ancient saying of Gondor while tending the wounded. Aragorn’s healing of the afflicted reveals the restorative nature of his kingship.",
+      "reference": "https://tolkiengateway.net/wiki/Ioreth"
+    },
+    {
+      "date": "2027-01-11",
+      "slot": "pm",
+      "quote": "The world outside has not become less real because the prisoner cannot see it.",
+      "speaker": "J.R.R. Tolkien",
+      "work": "On Fairy-Stories",
+      "chapter": "Recovery, Escape, Consolation",
+      "theme": "Hope",
+      "context": "Defending the value of imaginative literature, Tolkien argues that present confinement does not negate the reality of a larger world beyond it.",
+      "reference": "https://wist.info/tolkien-jrr/50299/"
     }
   ],
   "releaseTimes": {

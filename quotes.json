@@ -397,6 +397,28 @@
       "theme": "Hope",
       "context": "Defending the value of imaginative literature, Tolkien argues that present confinement does not negate the reality of a larger world beyond it.",
       "reference": "https://wist.info/tolkien-jrr/50299/"
+    },
+    {
+      "date": "2027-01-12",
+      "slot": "am",
+      "quote": "There is more in you of good than you know, child of the kindly West.",
+      "speaker": "Thorin Oakenshield",
+      "work": "The Hobbit",
+      "chapter": "The Return Journey",
+      "theme": "Encouragement",
+      "context": "At their reconciliation, Thorin recognizes the courage and wisdom Bilbo has shown throughout their journey, qualities the hobbit has underestimated in himself.",
+      "reference": "https://tolkiengateway.net/wiki/Bilbo"
+    },
+    {
+      "date": "2027-01-12",
+      "slot": "pm",
+      "quote": "… she brings strength to the spirit and turns sorrow to wisdom.",
+      "speaker": "Narrator",
+      "work": "The Silmarillion",
+      "chapter": "Valaquenta",
+      "theme": "Comfort",
+      "context": "Tolkien describes Nienna, whose compassion for the suffering of the world enables her to comfort those who grieve.",
+      "reference": "https://www.silmarillionwritersguild.org/node/4434"
     }
   ],
   "releaseTimes": {

@@ -419,6 +419,28 @@
       "theme": "Comfort",
       "context": "Tolkien describes Nienna, whose compassion for the suffering of the world enables her to comfort those who grieve.",
       "reference": "https://www.silmarillionwritersguild.org/node/4434"
+    },
+    {
+      "date": "2027-01-13",
+      "slot": "am",
+      "quote": "The deeds of Men will outlast us, Gimli.",
+      "speaker": "Legolas",
+      "work": "The Return of the King",
+      "chapter": "The Last Debate",
+      "theme": "Legacy",
+      "context": "As Gimli reflects on the fragility of human achievements, Legolas points to the lasting influence that even mortal lives can have.",
+      "reference": "https://tolkiengateway.net/wiki/The_Return_of_the_King/Quotations"
+    },
+    {
+      "date": "2027-01-13",
+      "slot": "pm",
+      "quote": "… no theme may be played that hath not its uttermost source in me …",
+      "speaker": "Eru Ilúvatar",
+      "work": "The Silmarillion",
+      "chapter": "Ainulindalë",
+      "theme": "Providence",
+      "context": "Ilúvatar addresses Melkor after his rebellion introduces discord into the Music of the Ainur. Tolkien presents the Creator’s purpose as greater than the discord of his creatures.",
+      "reference": "https://www.cambridge.org/core/books/abs/tolkien-and-the-mystery-of-literary-creation/epilogue/E1EAF24FB2BC167FBE07EC8A87EF6147"
     }
   ],
   "releaseTimes": {

@@ -463,6 +463,28 @@
       "theme": "Creativity",
       "context": "Tolkien grounds human imagination in the belief that people bear the image of their Creator. For him, artistic invention is a way to reflect that gift.",
       "reference": "https://www.cofo.edu/Portals/0/Images/ab124ad4-c1c9-458d-a7d2-970eee73fe4f.pdf?ver=KtjMkn8zLqlLUSaBjfEImg%3D%3D#page=38"
+    },
+    {
+      "date": "2027-01-15",
+      "slot": "am",
+      "quote": "I would not snare even an orc with a falsehood.",
+      "speaker": "Faramir",
+      "work": "The Two Towers",
+      "chapter": "The Window on the West",
+      "theme": "Integrity",
+      "context": "When Frodo suspects that Faramir is trying to deceive him, the captain insists that he will not resort to dishonesty, even against an enemy.",
+      "reference": "https://mythsoc.org/assets/ML_eLore137iGO8nUKVc9.pdf#page=184"
+    },
+    {
+      "date": "2027-01-15",
+      "slot": "pm",
+      "quote": "… the chief purpose of life, for any one of us, is to increase according to our capacity our knowledge of God …",
+      "speaker": "J.R.R. Tolkien",
+      "work": "The Letters of J.R.R. Tolkien",
+      "chapter": "Letter 310 to Camilla Unwin",
+      "theme": "Faith",
+      "context": "Responding to a student's question about the meaning of life in 1969, Tolkien connects knowing God with a life of worship and gratitude.",
+      "reference": "https://theology.worldea.org/wp-content/uploads/2020/12/ERT-29-2.pdf#page=82"
     }
   ],
   "releaseTimes": {

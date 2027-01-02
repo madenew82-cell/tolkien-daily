@@ -485,6 +485,28 @@
       "theme": "Faith",
       "context": "Responding to a student's question about the meaning of life in 1969, Tolkien connects knowing God with a life of worship and gratitude.",
       "reference": "https://theology.worldea.org/wp-content/uploads/2020/12/ERT-29-2.pdf#page=82"
+    },
+    {
+      "date": "2027-01-16",
+      "slot": "am",
+      "quote": "Short cuts make long delays.",
+      "speaker": "Pippin",
+      "work": "The Fellowship of the Ring",
+      "chapter": "A Short Cut to Mushrooms",
+      "theme": "Wisdom",
+      "context": "Pippin warns Frodo about the difficult terrain on their proposed route to the ferry. His practical advice is also colored by his hope of stopping at a favorite inn.",
+      "reference": "https://tolkiengateway.net/wiki/A_Short_Cut_to_Mushrooms"
+    },
+    {
+      "date": "2027-01-16",
+      "slot": "pm",
+      "quote": "We are horribly afraid – but we are coming with you; or following you like hounds.",
+      "speaker": "Merry",
+      "work": "The Fellowship of the Ring",
+      "chapter": "A Conspiracy Unmasked",
+      "theme": "Friendship",
+      "context": "At Crickhollow, Merry reveals that Frodo's friends have learned of his dangerous mission. They choose to stand beside him despite their fear.",
+      "reference": "https://static1.squarespace.com/static/5898d692b3db2ba7b8e2d1f6/t/6474e2fe4a0da5352f921f8f/1685381900100/Book%2B1%2B-%2BLOTR%2BBook%2BClub%2BNotes%2BPDF%2BTea%2Bwith%2BTolkien.pdf#page=12"
     }
   ],
   "releaseTimes": {
